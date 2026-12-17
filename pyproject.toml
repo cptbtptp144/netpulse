@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "netpulse"
+version = "2.0.0"
+description = "Concurrent HTTP, TLS, TCP and DNS health checks with the Python standard library"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {file = "LICENSE"}
+authors = [{name = "cptbtptp144"}]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/cptbtptp144/netpulse"
+Repository = "https://github.com/cptbtptp144/netpulse"
+Issues = "https://github.com/cptbtptp144/netpulse/issues"
+
+[project.scripts]
+netpulse = "netpulse.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

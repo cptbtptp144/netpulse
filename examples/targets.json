@@ -1,0 +1,11 @@
+{
+  "targets": [
+    {
+      "name": "Website",
+      "target": "https://example.com/",
+      "timeout": 5
+    },
+    "tcp://example.com:443",
+    "dns://example.com"
+  ]
+}
